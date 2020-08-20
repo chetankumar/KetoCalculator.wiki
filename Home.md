@@ -34,7 +34,8 @@ Ultimately, the user will provide a list of common, edible, and preferred ingred
 
 ### A Balanced mix of food-types
 Every food group has a theoretical maximum as its consumption limit. As an illustration, let's assume it's possible to complete a keto meal with around 300 grams of nuts and 10 grams of chicken. But just having an enormous amount of nuts, and very little amounts of other food-types may neither be healthy nor be palatable for the user, and not to say impractical! How would you cook just 10 grams of chicken?  
-In addition, for every user, there may be health concerns like type-2 diabetes, which would make nuts bad even in relative moderation, and only allow for smaller quantities.
+
+In addition, for every user, there may be health concerns like type-2 diabetes, which would make nuts bad even in relative moderation, and would only be allowed in smaller quantities.
 
 ### Unit of measurement constraints
 Even if we have a balanced mix of food, and an optimized meal plan calls for 254.67 grams of eggs, how would you split the final egg to reach the precise quantity? Would you waste a perfectly good egg, only to use 3.45 grams and discard the rest? What about 2.3 grams of tomato? or just 13 grams of a bread slice?  
