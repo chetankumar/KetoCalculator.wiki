@@ -34,7 +34,7 @@ Ultimately, the user will provide a list of common, edible, and preferred ingred
 
 Our numerical solver can optimize the food amounts to very precise, though arbitrary numbers. There are constraints around these amounts, which the solver will need to account for.
 
-### A Balanced mix of food-types
+### A Balanced ratio of food-types
 Every food group has a theoretical maximum as its consumption limit. As an illustration, let's assume it's possible to complete a keto meal with around 300 grams of nuts and 10 grams of chicken. But just having an enormous amount of nuts, and very little amounts of other food-types may neither be healthy nor be palatable for the user, and not to say impractical! How would you cook just 10 grams of chicken?  
 
 In addition, for every user, there may be health concerns like type-2 diabetes, which would make nuts bad even in relative moderation, and would only be allowed in smaller quantities.
